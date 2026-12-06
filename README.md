@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+- 🌱 I’m currently learning ...
+
+<details>
+  <summary> Aliados conocidos</summary>
+  
+  Ramon el Faraon, Rajoy, Chachiragui
+  
+</details>
 <!--
 **alerobeui/alerobeui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
